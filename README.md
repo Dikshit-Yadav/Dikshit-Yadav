@@ -2,12 +2,16 @@
   <img src="https://github.com/Dikshit-Yadav/Dikshit-Yadav/blob/main/banner.png" alt="Banner" width="100%" />
 </div>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dikshit-Yadav&label=Profile%20Views&color=8C8AFF&style=for-the-badge" />
+</p>
+
 <h1 align="center">
   Hi, I'm Dikshit Yadav 👋
 </h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=8C8AFF&center=true&vCenter=true&width=650&lines=BCA+AI+Student;Aspiring+Software+Development+Engineer;Full-Stack+Developer;Building+Scalable+Real-Time+Applications" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=8C8AFF&center=true&vCenter=true&width=650&lines=BCA+Student;Aspiring+Software+Development+Engineer;Full-Stack+Developer;Building+Scalable+Real-Time+Applications" />
 </div>
 
 <p align="center">
@@ -18,7 +22,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 BCA (Artificial Intelligence) student  
+- 🎓 BCA student  
 - 🚀 Aspiring Software Development Engineer (SDE)  
 - 🧠 Strong focus on **Backend Engineering, System Design & Real-Time Applications**  
 - ⚡ Passionate about building production-level clones and engineering-heavy projects  
